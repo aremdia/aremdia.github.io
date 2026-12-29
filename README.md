@@ -1,3 +1,3 @@
-# Folha Mimeo
+# Norte Digital
 
-Ferramentas gratuitas para professoras e professores: caça-palavras, nome pontilhado, tabuada, bingo, calendário e tabela de notas.
+Ferramentas gratuitas: ar-condicionado, professores e doces.

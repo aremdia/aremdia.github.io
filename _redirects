@@ -1,0 +1,9 @@
+/caca-palavras /professores/caca-palavras 301
+/nome-pontilhado /professores/nome-pontilhado 301
+/nota-por-acertos /professores/nota-por-acertos 301
+/tabuada /professores/tabuada 301
+/bingo /professores/bingo 301
+/calendario-2027 /professores/calendario-2027 301
+/frionamedida /ar/ 301
+/frionamedida/* /ar/:splat 301
+/folhamimeo /professores/ 301
