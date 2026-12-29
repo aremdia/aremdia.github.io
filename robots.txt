@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://folhamimeo.pages.dev/sitemap.xml
