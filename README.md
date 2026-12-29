@@ -1,0 +1,5 @@
+# Ar em Dia
+
+Ferramentas grátis de ar-condicionado: calculadora de BTU, gasto na conta de luz e verificação de PMOC.
+
+Site: https://aremdia.github.io
