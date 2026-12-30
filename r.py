@@ -43,6 +43,16 @@ for a,l,u,t,d,h in pin.PINS:
     if 'og:image' not in x:
         assert x.count('<meta property="og:title"')==1,u
         open(f,'w',encoding='utf-8').write(x.replace('<meta property="og:title"',f'<meta property="og:image" content="{D}pin/{a}.jpg"><meta property="og:image:width" content="1000"><meta property="og:image:height" content="1500"><meta property="og:title"'))
+# contador de visitas (Cloudflare Web Analytics)
+Z="<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"09b6daf4aa0f4c50bf4efd3d1ae88441\"}'></script><!-- End Cloudflare Web Analytics -->"
+n=0
+for f in sorted(glob.glob(F+'**/*.html',recursive=True)):
+    if f.endswith('404.html'):continue
+    x=open(f,encoding='utf-8').read()
+    if 'data-cf-beacon' in x:continue
+    assert x.count('</body>')==1,(f,x.count('</body>'))
+    open(f,'w',encoding='utf-8').write(x.replace('</body>',Z+'</body>'));n+=1
+print(n,'páginas com contador')
 ps=[p for p in sorted(os.path.relpath(x,F)[:-5] for x in glob.glob(F+'**/*.html',recursive=True)) if not p.endswith('404')]
 us=[p[:-5] if p.endswith('index') else p for p in ps]
 open(F+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{D}{u}</loc><lastmod>{HOJE}</lastmod></url>' for u in us)+'</urlset>\n')
