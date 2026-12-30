@@ -26,4 +26,4 @@ function con(){const n=Math.floor(V('n')),d=Math.floor(V('d')),v=Math.floor(V('v
  $('f').textContent=f;$('det').innerHTML=linhas([['Cascas por dia',nf(Math.ceil(n*t/d))],['Chocolate',nf(q.ch,1)+' kg'],q.re&&['Recheio pronto',nf(q.re,1)+' kg'],['Itens que faltam comprar',falta],tot&&['Total com os preços que você colocou',rs(tot)]])}
 $('lis').addEventListener('input',e=>{const d=e.target.dataset;if(d.j)J[d.j]=e.target.checked;if(d.p)P[d.p]=e.target.value;con()});['n','d','v','t','k'].forEach(c=>$(c).addEventListener('input',con));$('imp').onclick=()=>print();
 $('zap').onclick=()=>{if(!Q.length){$('n').focus();return}zap(`*Materiais para ${Math.floor(V('n'))} ovos de ${$('k').value} g*\n`+IT.map((a,i)=>Q[i]&&!J[i]?`- ${a[0]}: ${nf(Q[i],1)}${a[1]==='kg'?' kg':''}`:'').filter(Boolean).join('\n'))};con();
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "09b6daf4aa0f4c50bf4efd3d1ae88441"}'></script><!-- End Cloudflare Web Analytics --></body></html>

@@ -19,4 +19,4 @@ function con(){const a=Math.floor(V('ad')),c=Math.floor(V('cr')),n=a+c;X=null;if
  const g=n*+$('fat').value,bk=Math.ceil(g/500-1e-9)/2,d=c50(a*5+c*7),s=c50((a*10+c*8)*+$('ref').value),vb=bk*V('pb'),vd=d/100*V('pd'),vs=s/100*V('ps'),tot=vb+vd+vs;X={n,bk,d,s,tot};
  $('b').textContent=nf(bk,1)+' kg';$('det').innerHTML=linhas([['Pessoas',n],['Docinhos',nf(d)],['Salgados',nf(s)],vb&&['Bolo',rs(vb)],vd&&['Docinhos',rs(vd)],vs&&['Salgados',rs(vs)],tot&&['Total do orçamento',rs(tot)]])}
 CP.forEach(c=>$(c).addEventListener('input',con));$('imp').onclick=()=>print();$('zap').onclick=()=>{if(!X){$('ad').focus();return}zap(`*Festa para ${X.n} pessoas*\nBolo: ${nf(X.bk,1)} kg\nDocinhos: ${nf(X.d)}\nSalgados: ${nf(X.s)}`+(X.tot?`\n\n*Total: ${rs(X.tot)}*`:''))};con();
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "09b6daf4aa0f4c50bf4efd3d1ae88441"}'></script><!-- End Cloudflare Web Analytics --></body></html>

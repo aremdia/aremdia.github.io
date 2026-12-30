@@ -18,4 +18,4 @@ function go(){const ns=$('nomes').value.split('\n').map(s=>s.trim().slice(0,40))
  $('out').innerHTML=ns.slice(0,50).map(n=>{const tot=c+v;let max=t==='cursiva'?210:150,h;const ln=(e)=>linha(n,t,max,e),alt=()=>+ln(0).match(/viewBox="0 0 1000 ([\d.]+)/)[1];while((h=alt())*tot+tot*26>1190&&max>40)max-=5;
   return `<div class="folha${roxa()}"><div class="pg">${cab()}<div class="tit">${esc(n)}</div>${Array.from({length:tot},(_,i)=>`<div style="margin-bottom:2.3cqw">${ln(i>=c)}</div>`).join('')}</div></div>`}).join('')}
 fontes().then(go);document.addEventListener('input',go);document.addEventListener('change',go);$('imp').onclick=()=>print();
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "09b6daf4aa0f4c50bf4efd3d1ae88441"}'></script><!-- End Cloudflare Web Analytics --></body></html>

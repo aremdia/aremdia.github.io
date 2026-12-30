@@ -17,4 +17,4 @@
 const LT=['CADERNO','LAPISEU','ALIVROS','REGUAMO','PONTECA'];
 ['CADERNOX','LTIAMOSU','ALIVROBE','REGUAPIS','PONTECAL'].forEach((l,y)=>[...l].forEach((c,x)=>{$('mg').insertAdjacentHTML('beforeend',`<text x="${x*40+20}" y="${y*40+29}">${c}</text>`)}));
 const d=()=>{const n=$('nome').value.trim()||'Beatriz';$('demo').innerHTML=linha(n,'pontos',190)+linha(n,'cursiva',150)};fontes().then(()=>{d();$('mn').innerHTML=linha('Davi','pontos',190)+'<div style="height:10px"></div>'+linha('Davi','cursiva',150)});$('nome').addEventListener('input',d);$('fn').onsubmit=e=>{e.preventDefault();location.href='nome-pontilhado#'+encodeURIComponent($('nome').value.trim())};
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "09b6daf4aa0f4c50bf4efd3d1ae88441"}'></script><!-- End Cloudflare Web Analytics --></body></html>

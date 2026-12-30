@@ -17,4 +17,4 @@
 function con(){const g=+$('i').value,n=$('i').selectedOptions[0].text,x=V('g');if(x){$('t').textContent=nf(x,1)+' g de '+n.toLowerCase();const c=x/g;$('r').textContent=nf(c,2)+(c>=2?' xícaras':' xícara');$('det').innerHTML=linhas([['Em colheres de sopa',nf(c*16,1)],['Em colheres de chá',nf(c*48,1)]]);return}
  const v=g*$('q').value*$('u').value;$('t').textContent=`${$('q').selectedOptions[0].text} ${$('u').selectedOptions[0].text.split(',')[0]} de ${n.toLowerCase()}`;$('r').textContent=nf(v,v<20?1:0)+' g';$('det').innerHTML=linhas([['1 xícara cheia e rasa',g+' g'],['1 colher de sopa',nf(g/16,1)+' g']])}
 ['i','q','u'].forEach(c=>$(c).addEventListener('input',()=>{if(c!=='i')$('g').value='';con()}));$('g').addEventListener('input',con);con();
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "09b6daf4aa0f4c50bf4efd3d1ae88441"}'></script><!-- End Cloudflare Web Analytics --></body></html>

@@ -46,4 +46,4 @@ function go(){const ns=$('nomes').value.split('\n').map(s=>s.trim().replace(/\s+
  if(q==='tur')for(let i=0;i<u.length;i+=12)h+=fo(blo('cad',u.slice(i,i+12)));else h=u.map(n=>fo(q==='kit'?blo('cad',rep(n,6))+blo('liv',rep(n,6))+blo('lap',rep(n,20)):blo(q,rep(n,POR[q])))).join('');
  if(u.length>1)a.push(q==='tur'?`${u.length} etiquetas em ${Math.ceil(u.length/12)} ${u.length>12?'folhas':'folha'}.`:`${u.length} folhas, uma por criança.`);$('av').textContent=a.join(' ');$('out').innerHTML=h}
 bot();fontes().then(go);let tm;['nomes','turma','escola'].forEach(i=>$(i).addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(go,250)}));['que','letra','mat'].forEach(i=>$(i).addEventListener('change',go));$('imp').onclick=()=>{clearTimeout(tm);go();print()};
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "09b6daf4aa0f4c50bf4efd3d1ae88441"}'></script><!-- End Cloudflare Web Analytics --></body></html>
